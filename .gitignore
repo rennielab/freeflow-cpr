@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+dist/
+.vercel/
+.env
+.env.local
+*.log
+
+# Project-internal — not for the repo
+screenshots/
+uploads/
+NEXT-STEPS.md
